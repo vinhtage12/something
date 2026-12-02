@@ -233,3 +233,5 @@ services:
 - Nếu **không khai báo** `networks:` ở service → tất cả service tự động join vào **network mặc định** (`<project>_default`, driver `bridge`).
 - Các service trong **cùng 1 network** có thể gọi nhau qua **tên service** như hostname (nhờ DNS nội bộ của Docker).
 - Muốn 2 service **không** thấy nhau → đặt vào 2 network khác nhau, không share network chung.
+
+lkjsdfljk
